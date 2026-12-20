@@ -1,0 +1,7 @@
+stream,direction,amount,unit,density_kg_per_l,molar_mass_g_per_mol,uncertainty_pct
+process water,in,250,L,0.997,,0.5
+caustic soda,in,500,mol,,40.00,1
+dry solids,in,"1.250,5",kg,,,0.2
+product slurry,out,1500.5,kg,,,0.5
+evaporation,out,18.75,kg,,,2
+tank heel,accumulation,0.5,kg,,,5
