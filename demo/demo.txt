@@ -1,0 +1,19 @@
+$ python3 massbalance.py examples/batch.csv
+input        1519.75 kg
+output       1519.25 kg
+accumulation 0.5 kg
+residual     0 kg (in - out - accumulation)
+closure      0.0000% of input
+uncertainty  +/-8.017287341270736817472306533 kg (RSS)
+verdict      PASS
+
+$ python3 -m unittest discover -s tests
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.318s
+
+OK
+
+hostile input (NaN amount):
+error: line 2: amount must be finite, got 'NaN'
+exit=1
